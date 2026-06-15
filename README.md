@@ -30,12 +30,12 @@
 <table width="100%" border="0" cellpadding="16" cellspacing="0">
 <tr>
 <td width="50%" align="center" valign="top">
-<a href="https://www.designsystemscollective.com/designing-for-security-the-user-the-product-and-the-adversary-you-cant-see-d0ea497ceeaf?source=rss-b2aa9f029725------2"><img src="https://cdn-images-1.medium.com/max/1024/1*6m2GJzhnQaF7uBCXrGBi6A.png" width="260" /></a><br/><br/><a href="https://www.designsystemscollective.com/designing-for-security-the-user-the-product-and-the-adversary-you-cant-see-d0ea497ceeaf?source=rss-b2aa9f029725------2"><b>Designing for Security: the User, the Product, and the Adversary You Can’t See</b></a><br/>
-<sub>Apr 20, 2026</sub>
+<a href="https://medium.com/@cucyzx/lets-talk-about-usability-e430941e8d4e?source=rss-b2aa9f029725------2"><img src="https://cdn-images-1.medium.com/max/1024/1*zhK-Dyg2fbrHTmU2gl17yQ.png" width="260" /></a><br/><br/><a href="https://medium.com/@cucyzx/lets-talk-about-usability-e430941e8d4e?source=rss-b2aa9f029725------2"><b>Let's talk About Usability</b></a><br/>
+<sub>Jun 14, 2026</sub>
 </td>
 <td width="50%" align="center" valign="top">
-<a href="https://medium.com/@cucyzx/i-just-saw-a-robot-stitch-a-corn-kernel-d293421b274e?source=rss-b2aa9f029725------2"><img src="https://cdn-images-1.medium.com/max/1024/1*wJ8PYSRwQjeWUurkanyy4g.png" width="260" /></a><br/><br/><a href="https://medium.com/@cucyzx/i-just-saw-a-robot-stitch-a-corn-kernel-d293421b274e?source=rss-b2aa9f029725------2"><b>I Just Saw a Robot Stitch a Corn Kernel</b></a><br/>
-<sub>Apr 12, 2026</sub>
+<a href="https://www.designsystemscollective.com/designing-for-security-the-user-the-product-and-the-adversary-you-cant-see-d0ea497ceeaf?source=rss-b2aa9f029725------2"><img src="https://cdn-images-1.medium.com/max/1024/1*6m2GJzhnQaF7uBCXrGBi6A.png" width="260" /></a><br/><br/><a href="https://www.designsystemscollective.com/designing-for-security-the-user-the-product-and-the-adversary-you-cant-see-d0ea497ceeaf?source=rss-b2aa9f029725------2"><b>Designing for Security: the User, the Product, and the Adversary You Can’t See</b></a><br/>
+<sub>Apr 20, 2026</sub>
 </td>
 </tr>
 </table>
