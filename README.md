@@ -30,7 +30,7 @@
 <table width="100%" border="0" cellpadding="16" cellspacing="0">
 <tr>
 <td width="50%" align="center" valign="top">
-<a href="https://medium.com/@cucyzx/lets-talk-about-usability-e430941e8d4e?source=rss-b2aa9f029725------2"><img src="https://cdn-images-1.medium.com/max/1024/1*zhK-Dyg2fbrHTmU2gl17yQ.png" width="260" /></a><br/><br/><a href="https://medium.com/@cucyzx/lets-talk-about-usability-e430941e8d4e?source=rss-b2aa9f029725------2"><b>Let's talk About Usability</b></a><br/>
+<a href="https://medium.com/@cucyzx/lets-talk-about-usability-e430941e8d4e?source=rss-b2aa9f029725------2"><img src="https://cdn-images-1.medium.com/max/1024/1*o43UpKalS8Duy_lVcwYwzw.png" width="260" /></a><br/><br/><a href="https://medium.com/@cucyzx/lets-talk-about-usability-e430941e8d4e?source=rss-b2aa9f029725------2"><b>Let's talk About Usability</b></a><br/>
 <sub>Jun 14, 2026</sub>
 </td>
 <td width="50%" align="center" valign="top">
