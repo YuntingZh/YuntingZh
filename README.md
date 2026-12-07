@@ -12,6 +12,12 @@
   <sub>INTERACTION DESIGN &nbsp;·&nbsp; XR DEVELOPMENT &nbsp;·&nbsp; DESIGN SYSTEMS &nbsp;·&nbsp; RESEARCH</sub>
 </p>
 
+<br>
+
+<p align="center">
+  <a href="https://www.celiazhao.com/"><b>Portfolio → celiazhao.com</b></a>
+</p>
+
 <br><br>
 
 <p align="center">
